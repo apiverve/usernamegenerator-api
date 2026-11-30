@@ -1,0 +1,16 @@
+name: apiverve_usernamegenerator
+description: "Username Generator creates handle suggestions from a person's name or email address. It returns an array of suggested usernames based on the input, while paid plans can request multiple options at once."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/usernamegenerator?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/usernamegenerator-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
