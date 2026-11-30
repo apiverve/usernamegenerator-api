@@ -28,7 +28,10 @@ paths:
           schema:
             type: string
           required: true
-          description: The email address to generate usernames from
+          description: >-
+            The email address to generate usernames from. A plus tag
+            (john+news@) is dropped, and dots, dashes or underscores in the
+            local part split it into name parts
           example: sean@mail.com
         - name: count
           in: query
