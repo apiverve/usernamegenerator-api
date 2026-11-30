@@ -11,7 +11,7 @@ namespace APIVerve.API.UsernameGenerator
     public class UsernameGeneratorQueryOptions
     {
         /// <summary>
-        /// The email address to generate usernames from
+        /// The email address to generate usernames from. A plus tag (john+news@) is dropped, and dots, dashes or underscores in the local part split it into name parts
         /// </summary>
         [JsonProperty("email")]
         public string Email { get; set; }
